@@ -13,3 +13,22 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Ignore Gradle build output
+/build
+/app/build
+.gradle
+
+# Ignore Android Studio config
+.idea
+*.iml
+local.properties
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
